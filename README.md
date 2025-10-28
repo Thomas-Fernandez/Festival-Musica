@@ -1,2 +1,2 @@
 # Festival-Musica
-Aprenndiendo SASS y NPM
+Práctica SASS y NPM
